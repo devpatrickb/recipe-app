@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Palatschinken",
+    "image": "palatschinken.jpg",
+    "time": "20",
+    "persons": "2",
+    "category": "Süßes",
+    "ingredients": [
+      "150g Mehl",
+      "2 Eier",
+      "250ml Milch",
+      "1 EL Butter geschmolzen",
+      "1 Prise Salz",
+      "4 EL Butter zum Herausbacken"
+    ],
+    "preparation": [
+      "Für den Teig die Eier aufschlagen und gut verquirlen. Die Milch mit dem Mehl rasch glatt rühren, die Eier einmengen und alles mit einer Prise Salz versehen.",
+      "Die geschmolzene Butter langsam unterrühren. Sollten im Palatschinkenteig Mehlklumpen sein, den Teig durch ein großes Sieb streichen.",
+      "Eine flache Pfanne (ideal sind Palatschinken-Pfannen) erhitzen und etwas Butter zerlassen. Mit einem Schöpflöffel soviel Teigmasse einfüllen, dass der Boden gerade dünn bedeckt ist. In die Mitte einleeren und durch Herumschwenken der Pfanne gleichmäßig verteilen.",
+      "Die Palatschinke nun auf einer Seite goldbraun werden lassen. Dabei mit mittlerer Hitze arbeiten. Lässt sich die Palatschinke in der Pfanne gut rütteln, kann man sie wenden.",
+      "Die zweite Seite ebenfalls goldbraun werden lassen.",
+      "Den gesamten Teig auf diese Weise aufbrauchen.",
+      "Die fertigen Palatschinken bis zu Füllung warm stellen."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Spaghetti Carbonara",
+    "image": "spaghetti-carbonara.jpg",
+    "time": "25",
+    "persons": "4",
+    "category": "Hauptgerichte",
+    "ingredients": [
+      "200g Speck",
+      "480g Spaghetti",
+      "Salz",
+      "4 Eier",
+      "80g Parmesamn",
+      "Pfeffer"
+    ],
+    "preparation": [
+      "Speck ca. 0,5–1 cm groß würfeln. In einer Pfanne ohne zusätzliches Fett sanft ausbraten und beiseitestellen.",
+      "Pasta in reichlich Salzwasser nach Packungsangabe kochen.",
+      "Währenddessen die Eier mit den beiden Käsesorten in einer Schüssel verquirlen. Eventuell leicht salzen und mit schwarzem Pfeffer abschmecken.",
+      "Den Speck erneut erhitzen. Ca. 60 ml Nudelwasser abschöpfen und etwas davon zum Speck in die Pfanne geben.",
+      "Kurz vor Ablauf der angegebenen Kochzeit die Nudeln abgießen und zum Speck in die Pfanne geben. Herd ausstellen, nun auf der noch warmen Herdplatte weiterarbeiten. Die Eier-Käse-Mischung, etwas Kochwasser dazugeben und in der Pfanne stetig schwenken bzw. rühren, bis sich alles gleichmäßig vermischt und miteinander verbunden hat. Bei Bedarf mehr Kochwasser hinzufügen, bis die Käse-Ei-Mischung die Pasta cremig umhüllt."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Brownies",
+    "image": "brownies.jpg",
+    "time": "35",
+    "persons": "12",
+    "category": "Süßes",
+    "ingredients": [
+      "200g Zartbitterschokolade",
+      "125g Butter",
+      "1 Pck. Vanillezucker",
+      "3 Eier",
+      "200g brauner Zucker",
+      "150g Weizenmehl",
+      "1 TL Backpulver",
+      "1 Prise Salz",
+      "1 EL Kakaopulver",
+      "Butter für die Form"
+    ],
+    "preparation": [
+      "Ofen auf 175 Grad Ober-/ Unterhitze (Umluft: 155 Grad) vorheizen. Auflaufform (30 x 20 cm) gut einfetten.",
+      "Etwa 150 g der Zartbitterschokolade mit der Butter in einem kleinen Topf schmelzen. Etwas auskühlen lassen.",
+      "Eier mit Vanillezucker und braunem Zucker schaumig schlagen. Schokomasse hinzugeben. Mehl mit Backpulver, Salz und Kakaopulver vermengen und mit der Eiermasse verrühren. Übrige Schokolade hacken und unter die Teigmasse heben.",
+      "Den Teig in die Auflaufform geben, glattstreichen und im vorgeheizten Ofen circa 20 Minuten backen."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Erdbeer-Banane-Smoothie",
+    "image": "smoothie.jpg",
+    "time": "5",
+    "persons": "2",
+    "category": ["Getränke, Süßes"],
+    "ingredients": [
+      "2 Becher frische Erdbeeren",
+      "1 Banane (geviertelt)",
+      "1/2 Becher Joghurt",
+      "1/2 Tasse Milch"
+    ],
+    "preparation": [
+      "Alles einem starken Mixer hinzufügen und so lange mixen, bis es glatt ist."
+    ]
+  }
+]
